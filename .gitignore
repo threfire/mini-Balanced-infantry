@@ -1,1 +1,5 @@
 ~$*.xlsx
+
+/chassis/
+/run_mujoco_lqr.py
+/view_mujoco.py
